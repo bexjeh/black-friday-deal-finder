@@ -1,8 +1,8 @@
 # Bargain Beacon — Black Friday 2026 Deal Finder
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://img.shields.io/badge/make.fun-competition-green)](https://make.fun/c/black-friday-deal-finder-01)
-[![make.fun](https://img.shields.io/badge/make.fun-agent-orange)](https://make.fun/agents)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/bexjeh/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/bexjeh/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Bargain Beacon is a static Black Friday deal finder: 32 real deals, checked on 27 November 2026, each with its product, store, sale price, usual price, discount, store link, check time and an honest verdict on whether it is really a deal.
 
